@@ -1,0 +1,41 @@
+{
+  "currentUser": {
+    "id": "USR-1",
+    "name": "Juan Perez",
+    "email": "juan@empresa.com",
+    "role": "Administrador",
+    "avatar": "JP"
+  },
+  "settings": {
+    "companyName": "Mi Empresa S.A.S",
+    "timezone": "(GMT-05:00) Bogota",
+    "language": "Español",
+    "theme": "light",
+    "slaHours": "8",
+    "security": "2FA opcional"
+  },
+  "categories": [
+    { "id": "CAT-1", "name": "Redes", "description": "Incidencias relacionadas con conectividad, VPN o internet.", "status": "Activo" },
+    { "id": "CAT-2", "name": "Software", "description": "Errores de aplicaciones empresariales o licencias.", "status": "Activo" },
+    { "id": "CAT-3", "name": "Hardware", "description": "Problemas con equipos fisicos, impresoras o perifericos.", "status": "Activo" },
+    { "id": "CAT-4", "name": "Accesos", "description": "Restablecimiento de credenciales y permisos de acceso.", "status": "Activo" },
+    { "id": "CAT-5", "name": "Otros", "description": "Solicitudes generales o clasificacion pendiente.", "status": "Activo" }
+  ],
+  "users": [
+    { "id": "USR-1", "name": "Juan Perez", "email": "juan@empresa.com", "role": "Administrador", "status": "Activo", "avatar": "JP" },
+    { "id": "USR-2", "name": "Laura Gomez", "email": "laura@empresa.com", "role": "Tecnico", "status": "Activo", "avatar": "LG" },
+    { "id": "USR-3", "name": "Carlos Rojas", "email": "carlos@empresa.com", "role": "Tecnico", "status": "Activo", "avatar": "CR" },
+    { "id": "USR-4", "name": "Maria Vasquez", "email": "maria@empresa.com", "role": "Tecnico", "status": "Inactivo", "avatar": "MV" },
+    { "id": "USR-5", "name": "David Torres", "email": "david@empresa.com", "role": "Tecnico", "status": "Activo", "avatar": "DT" },
+    { "id": "USR-6", "name": "Ana Ruiz", "email": "ana@empresa.com", "role": "Cliente", "status": "Activo", "avatar": "AR" }
+  ],
+  "tickets": [
+    { "id": "TK-1258", "title": "No puedo acceder al correo corporativo", "client": "Empresa ABC", "priority": "Alta", "status": "Abierto", "category": "Accesos", "technician": "Laura Gomez", "createdAt": "2026-04-19T10:30:00", "updatedAt": "2026-04-19T11:15:00", "description": "El usuario reporta que no puede ingresar a su correo corporativo desde Outlook ni desde la web. Al intentar iniciar sesion, aparece un error de autenticacion.", "attachments": ["error_outlook.png (120 KB)"], "history": [{ "date": "2026-04-19 10:30", "author": "Juan Perez", "action": "Ticket creado" }, { "date": "2026-04-19 10:45", "author": "Sistema", "action": "Cambio de estado: Pendiente a Abierto" }, { "date": "2026-04-19 11:05", "author": "Laura Gomez", "action": "Se asigno el ticket al tecnico" }], "comments": [{ "author": "Laura Gomez", "message": "Estoy revisando las credenciales sincronizadas con Azure AD.", "date": "2026-04-19 11:12" }] },
+    { "id": "TK-1257", "title": "Problemas con la impresora de facturacion", "client": "Soluciones S.A.S", "priority": "Media", "status": "En Proceso", "category": "Hardware", "technician": "Carlos Rojas", "createdAt": "2026-04-19T09:50:00", "updatedAt": "2026-04-19T10:15:00", "description": "La impresora principal no completa los trabajos de impresion del area contable.", "attachments": [], "history": [], "comments": [] },
+    { "id": "TK-1256", "title": "Lentitud en el sistema contable", "client": "Comercial del Norte", "priority": "Media", "status": "En Espera", "category": "Software", "technician": "Maria Vasquez", "createdAt": "2026-04-18T14:30:00", "updatedAt": "2026-04-18T16:45:00", "description": "El ERP tarda mas de 20 segundos en cargar reportes financieros.", "attachments": [], "history": [], "comments": [] },
+    { "id": "TK-1255", "title": "Falla en la conexion a internet", "client": "Constructora Fix", "priority": "Alta", "status": "Abierto", "category": "Redes", "technician": "Laura Gomez", "createdAt": "2026-04-18T13:05:00", "updatedAt": "2026-04-18T14:20:00", "description": "Hay intermitencia de red en el piso administrativo.", "attachments": [], "history": [], "comments": [] },
+    { "id": "TK-1254", "title": "Necesito acceso a la carpeta compartida", "client": "Distribuidora Silva", "priority": "Baja", "status": "Resuelto", "category": "Accesos", "technician": "Carlos Rojas", "createdAt": "2026-04-18T11:40:00", "updatedAt": "2026-04-18T12:10:00", "description": "Usuario requiere permisos a carpeta de compras.", "attachments": [], "history": [], "comments": [] },
+    { "id": "TK-1253", "title": "Error al iniciar sesion en el ERP", "client": "Logistica Express", "priority": "Alta", "status": "Abierto", "category": "Software", "technician": "David Torres", "createdAt": "2026-04-17T15:30:00", "updatedAt": "2026-04-17T17:05:00", "description": "Error 403 al autenticar usuario administrativo.", "attachments": [], "history": [], "comments": [] },
+    { "id": "TK-1252", "title": "No funciona el escaner del area juridica", "client": "Oficina Principal", "priority": "Media", "status": "En Proceso", "category": "Hardware", "technician": "Maria Vasquez", "createdAt": "2026-04-17T09:25:00", "updatedAt": "2026-04-17T10:10:00", "description": "El escaner no es detectado por el equipo principal.", "attachments": [], "history": [], "comments": [] }
+  ]
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Configuracion</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="settings">
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="app-main">
+      <header id="topbar"></header>
+      <main class="page-content">
+        <section class="page-header">
+          <div class="page-title"><h2>Configuracion General</h2><p>Personaliza identidad, idioma y preferencias operativas del sistema.</p></div>
+        </section>
+        <section class="panel">
+          <div class="settings-tabs">
+            <button class="settings-tab active">General</button>
+            <button class="settings-tab">Notificaciones</button>
+            <button class="settings-tab">SLA</button>
+            <button class="settings-tab">Seguridad</button>
+          </div>
+          <form id="settings-form" class="grid detail-grid">
+            <div class="form-grid">
+              <div class="form-group"><label>Nombre de la empresa</label><input class="input" name="companyName"></div>
+              <div class="form-group"><label>Zona horaria</label><select class="select" name="timezone"><option>(GMT-05:00) Bogota</option><option>(GMT-04:00) Caracas</option></select></div>
+              <div class="form-group"><label>Idioma</label><select class="select" name="language"><option>Español</option><option>English</option></select></div>
+              <div class="form-group"><label>Modo visual</label><select class="select" name="theme"><option value="light">Claro</option><option value="dark">Oscuro</option></select></div>
+              <div class="form-group"><label>SLA por defecto (horas)</label><input class="input" name="slaHours" type="number" min="1"></div>
+            </div>
+            <div class="upload-box">
+              <div>
+                <i class="fa-regular fa-image" style="font-size:2rem; color:var(--muted);"></i>
+                <p style="margin-top:12px; font-weight:600;">Seleccionar archivo</p>
+                <span class="helper-text">Formato PNG, JPG o SVG</span>
+              </div>
+            </div>
+            <div class="form-footer" style="grid-column:1 / -1;">
+              <button class="btn" type="submit">Guardar Cambios</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("settings-form");
+      const settings = Storage.getSettings();
+      Object.entries(settings).forEach(([key, value]) => {
+        const field = form.elements.namedItem(key);
+        if (field) field.value = value;
+      });
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = Object.fromEntries(new FormData(form).entries());
+        Storage.saveSettings(data);
+        UI.toast("Configuracion actualizada.");
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Crear Ticket</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/tickets.js" defer></script>
+</head>
+<body data-page="create-ticket">
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="app-main">
+      <header id="topbar"></header>
+      <main class="page-content">
+        <section class="page-header">
+          <div class="page-title"><h2>Crear Nuevo Ticket</h2><p>Registra una incidencia y asignala al flujo operativo adecuado.</p></div>
+        </section>
+        <section class="panel">
+          <form id="create-ticket-form" class="form-grid">
+            <div class="form-grid two-col">
+              <div class="form-group">
+                <label>Titulo del ticket</label>
+                <input class="input" name="title" placeholder="Ej. No puedo acceder al correo corporativo" required>
+              </div>
+              <div class="form-group">
+                <label>Cliente</label>
+                <input class="input" name="client" placeholder="Empresa ABC" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Descripcion</label>
+              <textarea class="textarea" name="description" placeholder="Describe detalladamente el problema..." required></textarea>
+            </div>
+            <div class="form-grid three-col">
+              <div class="form-group"><label>Categoria</label><select class="select" name="category"><option value="">Seleccionar categoria</option></select></div>
+              <div class="form-group"><label>Prioridad</label><select class="select" name="priority" required><option value="">Seleccionar prioridad</option><option>Alta</option><option>Media</option><option>Baja</option></select></div>
+              <div class="form-group"><label>Tecnico asignado</label><select class="select" name="technician"><option value="">Asignacion automatica</option></select></div>
+            </div>
+            <div class="form-group">
+              <label>Adjuntar archivo</label>
+              <input class="file-input" type="file" name="attachment">
+            </div>
+            <div class="form-footer">
+              <a class="btn-ghost" href="tickets.html">Cancelar</a>
+              <button class="btn" type="submit">Crear Ticket</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

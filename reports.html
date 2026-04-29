@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Reportes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/charts.js" defer></script>
+  <script src="js/reports.js" defer></script>
+</head>
+<body data-page="reports">
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="app-main">
+      <header id="topbar"></header>
+      <main class="page-content" id="reports-page">
+        <section class="page-header">
+          <div class="page-title"><h2>Reportes</h2><p>Vista analitica del comportamiento operativo y cumplimiento.</p></div>
+          <div class="page-actions">
+            <select class="select"><option>Tickets por categoria</option><option>Tickets por tecnico</option></select>
+            <input class="input" value="13 May 2026 - 19 May 2026">
+            <button class="btn">Generar</button>
+          </div>
+        </section>
+        <section class="stats-inline" id="reports-kpis"></section>
+        <section class="report-grid" style="margin-top:20px;">
+          <article class="chart-card">
+            <div class="section-header"><h3>Tickets por Categoria</h3></div>
+            <div class="chart-wrapper"><canvas id="reports-category-chart"></canvas></div>
+          </article>
+          <article class="chart-card">
+            <div class="section-header"><h3>Tickets por Dia</h3></div>
+            <div class="chart-wrapper"><canvas id="reports-line-chart"></canvas></div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Iniciar sesion</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body data-page="login">
+  <main class="login-page">
+    <section class="login-shell">
+      <aside class="login-brand">
+        <div class="login-brand-copy">
+          <span class="brand-logo"><img src="assets/logo/assistti-mark.svg" alt="AssistTi"></span>
+          <h2>AssistTi</h2>
+          <p>Soporte inteligente para empresas modernas. Gestion centralizada de tickets, usuarios y operacion tecnica.</p>
+        </div>
+        <div class="login-visual">
+          <div class="orbit-icons">
+            <span><i class="fa-solid fa-shield-halved"></i></span>
+            <span><i class="fa-solid fa-cloud"></i></span>
+            <span><i class="fa-solid fa-headset"></i></span>
+            <span><i class="fa-solid fa-microchip"></i></span>
+          </div>
+          <div class="avatar" style="width:94px;height:94px;font-size:2rem;"><i class="fa-solid fa-headset"></i></div>
+        </div>
+      </aside>
+      <div class="login-form-wrap">
+        <div class="login-card">
+          <div class="page-title" style="margin-bottom:24px;">
+            <div>
+              <h2>Iniciar sesion</h2>
+              <p>Ingresa tus credenciales para acceder al centro operativo.</p>
+            </div>
+          </div>
+          <form id="login-form" class="form-grid">
+            <div class="form-group">
+              <label for="email">Usuario o correo</label>
+              <input class="input" id="email" name="email" type="email" placeholder="juan@empresa.com" value="juan@empresa.com" required>
+            </div>
+            <div class="form-group">
+              <label for="password">Contraseña</label>
+              <input class="input" id="password" name="password" type="password" placeholder="••••••••" value="123456" required>
+            </div>
+            <div class="checkbox-row">
+              <label class="checkbox"><input type="checkbox" checked> Recordarme</label>
+              <a class="helper-text" href="#">¿Olvidaste tu contraseña?</a>
+            </div>
+            <button class="btn" type="submit">Iniciar sesion</button>
+          </form>
+          <p class="footer-note" style="margin-top:26px;">¿No tienes una cuenta? Contacta al administrador.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

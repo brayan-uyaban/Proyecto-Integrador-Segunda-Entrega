@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Usuarios</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/tables.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/users.js" defer></script>
+</head>
+<body data-page="users">
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="app-main">
+      <header id="topbar"></header>
+      <main class="page-content" id="users-page">
+        <section class="page-header">
+          <div class="page-title"><h2>Usuarios</h2><p>Administracion de administradores, tecnicos y clientes.</p></div>
+        </section>
+        <section class="grid split-grid">
+          <article class="table-card">
+            <form id="user-filters" class="search-filters" style="grid-template-columns:1.8fr 1fr 1fr; margin-bottom:18px;">
+              <input class="input" name="search" placeholder="Buscar usuario...">
+              <select class="select" name="role"><option>Todos</option><option>Administrador</option><option>Tecnico</option><option>Cliente</option></select>
+              <select class="select" name="status"><option>Todos</option><option>Activo</option><option>Inactivo</option></select>
+            </form>
+            <div class="table-wrapper">
+              <table>
+                <thead><tr><th>Nombre</th><th>Correo</th><th>Rol</th><th>Estado</th><th>Acciones</th></tr></thead>
+                <tbody id="users-table-body"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="panel">
+            <div class="section-header"><h3>Nuevo Usuario</h3></div>
+            <form id="user-create-form" class="form-grid">
+              <div class="form-group"><label>Nombre</label><input class="input" name="name" required></div>
+              <div class="form-group"><label>Correo</label><input class="input" type="email" name="email" required></div>
+              <div class="form-group"><label>Rol</label><select class="select" name="role"><option>Administrador</option><option>Tecnico</option><option>Cliente</option></select></div>
+              <div class="form-group"><label>Estado</label><select class="select" name="status"><option>Activo</option><option>Inactivo</option></select></div>
+              <button class="btn" type="submit">Guardar Usuario</button>
+            </form>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

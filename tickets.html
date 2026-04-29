@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Tickets</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/tables.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/tickets.js" defer></script>
+</head>
+<body data-page="tickets">
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="app-main">
+      <header id="topbar"></header>
+      <main class="page-content">
+        <section class="page-header">
+          <div class="page-title"><h2>Tickets</h2><p>Gestion y seguimiento de incidentes del soporte.</p></div>
+          <a class="btn" href="create-ticket.html"><i class="fa-solid fa-plus"></i> Nuevo Ticket</a>
+        </section>
+        <section class="table-card">
+          <form id="tickets-filters" class="search-filters" style="margin-bottom:18px;">
+            <input class="input" name="search" placeholder="Buscar por palabra clave...">
+            <select class="select" name="status"><option>Todos</option><option>Abierto</option><option>En Proceso</option><option>En Espera</option><option>Resuelto</option></select>
+            <select class="select" name="priority"><option>Todos</option><option>Alta</option><option>Media</option><option>Baja</option></select>
+            <select class="select" name="category"><option>Todos</option><option>Redes</option><option>Software</option><option>Hardware</option><option>Accesos</option><option>Otros</option></select>
+            <select class="select" name="technician"><option>Todos</option><option>Laura Gomez</option><option>Carlos Rojas</option><option>Maria Vasquez</option><option>David Torres</option></select>
+          </form>
+          <div class="table-wrapper">
+            <table>
+              <thead><tr><th>ID</th><th>Titulo</th><th>Cliente</th><th>Prioridad</th><th>Estado</th><th>Tecnico</th><th>Creado</th></tr></thead>
+              <tbody id="tickets-table-body"></tbody>
+            </table>
+          </div>
+          <div class="pagination">
+            <span class="helper-text" id="tickets-count"></span>
+            <div class="pagination-list">
+              <button class="active">1</button><button>2</button><button>3</button><button>4</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

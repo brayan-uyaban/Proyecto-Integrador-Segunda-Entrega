@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/tables.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/charts.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="app-main">
+      <header id="topbar"></header>
+      <main class="page-content" id="dashboard-page">
+        <section class="panel hero-summary">
+          <div class="page-header" style="margin:0;">
+            <div class="page-title">
+              <h2>Dashboard</h2>
+              <p>Bienvenido de nuevo. Aqui tienes el resumen general de la operacion AssistTi.</p>
+            </div>
+            <div class="btn-ghost">13 May 2026 - 19 May 2026</div>
+          </div>
+        </section>
+        <section class="grid metric-grid" id="metrics-grid" style="margin-top:20px;"></section>
+        <section class="charts-grid" style="margin-top:20px;">
+          <article class="chart-card">
+            <div class="section-header"><h3>Tickets por Categoria</h3></div>
+            <div class="chart-wrapper"><canvas id="category-chart"></canvas></div>
+          </article>
+          <article class="chart-card">
+            <div class="section-header"><h3>Tickets por Estado</h3></div>
+            <div class="chart-wrapper"><canvas id="status-chart"></canvas></div>
+          </article>
+        </section>
+        <section class="table-card records-table">
+          <div class="table-toolbar">
+            <div>
+              <h3>Ultimos Tickets Registrados</h3>
+              <p class="helper-text">Vista rapida de los incidentes mas recientes.</p>
+            </div>
+            <a class="btn-ghost" href="tickets.html">Ver todos los tickets</a>
+          </div>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr><th>ID</th><th>Titulo</th><th>Cliente</th><th>Prioridad</th><th>Estado</th><th>Tecnico</th><th>Creado</th></tr>
+              </thead>
+              <tbody id="recent-tickets"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

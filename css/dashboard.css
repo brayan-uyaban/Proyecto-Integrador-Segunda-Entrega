@@ -1,0 +1,31 @@
+.overview-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 20px;
+}
+
+.records-table {
+  margin-top: 20px;
+}
+
+.hero-summary {
+  padding: 24px 28px;
+  background:
+    linear-gradient(120deg, rgba(37, 99, 235, 0.1), rgba(6, 182, 212, 0.06)),
+    var(--surface);
+}
+
+.hero-summary .page-title h2 {
+  font-size: 1.85rem;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 20px;
+}

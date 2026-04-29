@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssistTi | Detalle Ticket</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/tickets.js" defer></script>
+</head>
+<body data-page="ticket-detail">
+  <div class="app-shell">
+    <aside id="sidebar"></aside>
+    <div class="app-main">
+      <header id="topbar"></header>
+      <main class="page-content" id="ticket-detail-page">
+        <div class="breadcrumb"><a href="tickets.html"><i class="fa-solid fa-arrow-left"></i> Volver a la lista</a></div>
+        <section class="page-header">
+          <div class="page-title"><h2 id="ticket-id"></h2></div>
+          <div id="ticket-status-badge"></div>
+        </section>
+        <section class="grid detail-grid">
+          <article class="detail-card"><h3>Informacion del Ticket</h3><div id="ticket-info" style="margin-top:16px;"></div></article>
+          <article class="detail-card">
+            <h3>Descripcion</h3>
+            <p id="ticket-description" style="margin-top:16px; line-height:1.7;"></p>
+            <div style="margin-top:20px;">
+              <strong>Adjuntos</strong>
+              <div id="ticket-attachments" class="inline-actions" style="margin-top:12px;"></div>
+            </div>
+          </article>
+        </section>
+        <section class="grid detail-grid" style="margin-top:20px;">
+          <article class="detail-card">
+            <div class="section-header"><h3>Historial del Ticket</h3></div>
+            <div class="timeline" id="ticket-history"></div>
+          </article>
+          <article class="detail-card">
+            <div class="section-header"><h3>Estado y Comentarios</h3></div>
+            <form id="status-form" class="form-grid">
+              <select class="select" id="status-select">
+                <option>Abierto</option><option>En Proceso</option><option>En Espera</option><option>Resuelto</option>
+              </select>
+              <button class="btn" type="submit">Actualizar Estado</button>
+            </form>
+            <div id="ticket-comments" class="form-grid" style="margin-top:20px;"></div>
+            <form id="comment-form" class="comment-box">
+              <input class="input" id="comment-input" placeholder="Escribir comentario...">
+              <button class="btn" type="submit">Enviar</button>
+            </form>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
